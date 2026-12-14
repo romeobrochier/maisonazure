@@ -321,7 +321,7 @@ p{margin:0}
 </div>
 
 <header class="nav">
- <a class="mark" href="#top" aria-label="Maison Azuré, accueil"><svg viewBox="100 66 440 404"><use href="#mono" style="--sw:18"/></svg></a>
+ <a class="mark" href="#top" aria-label="Maison Azuré, accueil"><svg viewBox="0 0 440 404"><use href="#mono" style="--sw:18"/></svg></a>
  <ul>
   <li><a href="#top">Accueil</a></li>
   <li><a href="#a-propos">À propos</a></li>
@@ -355,7 +355,7 @@ p{margin:0}
  <span class="badge">Maison</span>
  <div class="stamp" aria-hidden="true">
   <svg class="ring" viewBox="0 0 120 120"><defs><path id="circ" d="M60,60m-45,0a45,45 0 1,1 90,0a45,45 0 1,1 -90,0"/></defs><circle cx="60" cy="60" r="58" fill="none" stroke="#000" stroke-width=".9"/><circle cx="60" cy="60" r="33" fill="none" stroke="#000" stroke-width=".9"/><text font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="12" fill="#000"><textPath href="#circ" textLength="280" lengthAdjust="spacing">window to the sea · maison azuré · </textPath></text></svg>
-  <svg class="core" viewBox="100 66 440 404"><use href="#mono" style="--sw:16"/></svg>
+  <svg class="core" viewBox="0 0 440 404"><use href="#mono" style="--sw:16"/></svg>
  </div>
  <div class="slogan">
   <h2><span class="w"><span>Window</span></span> <span class="w"><span>to</span></span> <span class="w"><span>the</span></span> <span class="w"><span>sea</span></span></h2>
@@ -451,7 +451,7 @@ p{margin:0}
      <svg class="bk" viewBox="0 0 400 470" style="--t:#d8c7ad;color:#1f2a4a" aria-hidden="true"><use href="#tsb"/></svg>
      <svg class="fr" viewBox="0 0 400 470" style="--t:#d8c7ad;color:#1f2a4a" role="img" aria-label="T-shirt sable manches courtes, coton bio"><use href="#tsf"/></svg>
     </div></div>
-    <div class="tmeta"><h3>Coton bio</h3><span class="price">21,60 €</span></div>
+    <div class="tmeta"><h3>Coton bio</h3><span class="price">26,40 €</span></div>
     <p>Coton issu de l'agriculture biologique, doux et respirant.</p>
     <button class="pill pick mag" data-n="sw-sable" data-sl="sl-s" data-m="mt-bio">Personnaliser</button>
    </article>
@@ -483,7 +483,7 @@ p{margin:0}
      <svg class="bk" viewBox="0 0 400 470" style="--t:#2a8dbb;color:#f3efe6" aria-hidden="true"><use href="#tlb"/></svg>
      <svg class="fr" viewBox="0 0 400 470" style="--t:#2a8dbb;color:#f3efe6" role="img" aria-label="T-shirt azur manches longues, coton bio"><use href="#tlf"/></svg>
     </div></div>
-    <div class="tmeta"><h3>Coton bio</h3><span class="price">24,00 €</span></div>
+    <div class="tmeta"><h3>Coton bio</h3><span class="price">30,00 €</span></div>
     <p>Coton issu de l'agriculture biologique, doux et respirant.</p>
     <button class="pill pick mag" data-n="sw-azur" data-sl="sl-l" data-m="mt-bio">Personnaliser</button>
    </article>
@@ -631,7 +631,7 @@ const swatch=b=>{
  if(anim)G.to(stage,{'--t':b.dataset.t,color:b.dataset.p,duration:.7,ease:'power2.out'});
  else{stage.style.setProperty('--t',b.dataset.t);stage.style.color=b.dataset.p}
 };
-const PRICE={s:{syn:'14,40 €',bio:'21,60 €',pre:'70,80 €'},l:{syn:'16,80 €',bio:'24,00 €',pre:'82,80 €'}};
+const PRICE={s:{syn:'14,40 €',bio:'26,40 €',pre:'70,80 €'},l:{syn:'16,80 €',bio:'30,00 €',pre:'82,80 €'}};
 const MAT={syn:'coton synthétique',bio:'coton bio',pre:'coton bio premium'};
 let mat='syn';
 const price=()=>{const sl=stage.dataset.sl;$('#pname').textContent=(sl==='s'?'Manches courtes, ':'Manches longues, ')+MAT[mat];$('#pval').textContent=PRICE[sl][mat]};
